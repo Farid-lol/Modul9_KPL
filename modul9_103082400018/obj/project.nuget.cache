@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "p9OwF8tAmcY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Farid\\Downloads\\modul9_103082400024\\modul9-main\\modul9_103082400024\\modul9_103082400024\\modul9_103082400018.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Farid\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.6\\microsoft.aspnetcore.openapi.10.0.6.nupkg.sha512",
+    "C:\\Users\\Farid\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\Farid\\.nuget\\packages\\scalar.aspnetcore\\2.14.6\\scalar.aspnetcore.2.14.6.nupkg.sha512"
+  ],
+  "logs": []
+}
